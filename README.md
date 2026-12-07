@@ -1,0 +1,3 @@
+# Balogh János — Static Media CDN
+
+Served via jsDelivr: https://cdn.jsdelivr.net/gh/cannahuntv-ship-it/BalogJanos-cdn@main/assets/...
